@@ -1,0 +1,70 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "dominodev.all-twemoji-emotes",
+	"name": "All Twemoji Emotes",
+	"version": "v1.0.0",
+	"developer": "dominodev",
+	"description": "Adds every single twemoji to the gd emotes!",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3",
+		"kx_.custom-emotes-api": ">=1.0.0",
+		"kx_.better-emote-picker": ">=1.0.2"
+	},
+	"resources": {
+		"spritesheets": {
+			"TwemojiA": ["emojis/A/*.png"],
+			"TwemojiB": ["emojis/B/*.png"],
+			"TwemojiBTwo": ["emojis/B2/*.png"],
+			"TwemojiC": ["emojis/C/*.png"],
+			"TwemojiCTwo": ["emojis/C2/*.png"],
+			"TwemojiD": ["emojis/D/*.png"],
+			"TwemojiE": ["emojis/E/*.png"],
+			"TwemojiF": ["emojis/F/*.png"],
+			"TwemojiFTwo": ["emojis/F2/*.png"],
+			"TwemojiFlags": ["emojis/Flags/*.png"],
+			"TwemojiFlags2": ["emojis/Flags2/*.png"],
+			"TwemojiG": ["emojis/G/*.png"],
+			"TwemojiH": ["emojis/H/*.png"],
+			"TwemojiI": ["emojis/I/*.png"],
+			"TwemojiJ": ["emojis/J/*.png"],
+			"TwemojiK": ["emojis/K/*.png"],
+			"TwemojiL": ["emojis/L/*.png"],
+			"TwemojiM": ["emojis/M/*.png"],
+			"TwemojiMTwo": ["emojis/M2/*.png"],
+			"TwemojiMThree": ["emojis/M3/*.png"],
+			"TwemojiMFour": ["emojis/M4/*.png"],
+			"TwemojiMFive": ["emojis/M5/*.png"],
+			"TwemojiN": ["emojis/N/*.png"],
+			"TwemojiO": ["emojis/O/*.png"],
+			"TwemojiOther": ["emojis/Other/*.png"],
+			"TwemojiP": ["emojis/P/*.png"],
+			"TwemojiPTwo": ["emojis/P2/*.png"],
+			"TwemojiPThree": ["emojis/P3/*.png"],
+			"TwemojiPFour": ["emojis/P4/*.png"],
+			"TwemojiR": ["emojis/R/*.png"],
+			"TwemojiS": ["emojis/S/*.png"],
+			"TwemojiSTwo": ["emojis/S2/*.png"],
+			"TwemojiT": ["emojis/T/*.png"],
+			"TwemojiU": ["emojis/U/*.png"],
+			"TwemojiV": ["emojis/V/*.png"],
+			"TwemojiW": ["emojis/W/*.png"],
+			"TwemojiWTwo": ["emojis/W2/*.png"],
+			"TwemojiWThree": ["emojis/W3/*.png"],
+			"TwemojiWFour": ["emojis/W4/*.png"],
+			"TwemojiX": ["emojis/X/*.png"],
+			"TwemojiY": ["emojis/Y/*.png"],
+			"TwemojiZ": ["emojis/Z/*.png"]
+		}
+
+	},
+
+	"early-load": true,
+	"tags": ["online", "content", "customization"],
+	"links": {"source": "https://github.com/DominoKiddoo/twemoji-gdmod"}
+}
