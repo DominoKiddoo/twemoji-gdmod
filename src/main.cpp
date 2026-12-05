@@ -11,6 +11,24 @@ std::vector<std::string> sheetNamesExternal = {"Twemoji - A", "Twemoji - B", "Tw
 
 $on_game(Loaded) {
 
+    auto containerResult = CustomEmotesContainer::create("test");
+    CustomEmotesContainer* container = containerResult.unwrap();
+    if (!containerResult.ok()) return;
+    CustomEmoteOptions options {};
+    options.color = ccColor3B { 255, 255, 255 };
+    options.scale = 1;
+    
+    auto emoteResult = container->NewEmoteFromSpritesheet(
+        fmt::format("{}{}", ""_spr, "abacus.png"_spr),
+        "testtesttesttest",
+        options
+    );
+
+    if (!emoteResult.ok()) {
+        log::warn("twemoji could not be created. Reason: {}", emoteResult.unwrapErr());
+    }
+
+    /*
     for (int i = 0; i < std::size(sheetNames); i++) {
         auto dict = CCDictionary::createWithContentsOfFile(
             fmt::format("{}/{}.plist", Mod::get()->getResourcesDir(), sheetNames[i]).c_str()
@@ -52,7 +70,7 @@ $on_game(Loaded) {
             }
         }
     }
-
+    */
 
 };
 
