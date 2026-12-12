@@ -8,7 +8,7 @@
 	},
 	"id": "dominodev.all-twemoji-emotes",
 	"name": "All Twemoji Emotes",
-	"version": "v1.0.1",
+	"version": "v1.0.2",
 	"developer": "dominodev",
 	"description": "Adds every single twemoji to the gd emotes!",
 	"dependencies": {
